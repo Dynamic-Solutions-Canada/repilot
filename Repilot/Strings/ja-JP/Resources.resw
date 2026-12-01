@@ -37,7 +37,7 @@
     <value>今すぐテスト</value>
   </data>
   <data name="AboutDescription" xml:space="preserve">
-    <value>Copilot キーで、カスタムショートカットの送信、テキストの入力、アプリまたはリンクを開く、Windows の機能の実行ができます。</value>
+    <value>キーボードの Copilot キーの動作を選択できます。カスタムショートカットの送信、テキストの入力、アプリやリンクの起動、Windows の機能の実行に対応しています。</value>
   </data>
   <data name="HowItWorks" xml:space="preserve">
     <value>仕組み</value>
@@ -367,25 +367,25 @@
     <value>ナレーター</value>
   </data>
   <data name="Function_narrator_Description" xml:space="preserve">
-    <value>ナレーターのスクリーンリーダーを切り替えます。</value>
+    <value>スクリーンリーダーのナレーターのオン/オフを切り替えます。</value>
   </data>
   <data name="Function_on-screen-keyboard_Name" xml:space="preserve">
     <value>スクリーンキーボード</value>
   </data>
   <data name="Function_on-screen-keyboard_Description" xml:space="preserve">
-    <value>スクリーンキーボードを切り替えます。</value>
+    <value>スクリーンキーボードのオン/オフを切り替えます。</value>
   </data>
   <data name="Function_color-filters_Name" xml:space="preserve">
     <value>カラーフィルター</value>
   </data>
   <data name="Function_color-filters_Description" xml:space="preserve">
-    <value>カラーフィルターを切り替えます。</value>
+    <value>カラーフィルターのオン/オフを切り替えます。</value>
   </data>
   <data name="Function_live-captions_Name" xml:space="preserve">
     <value>ライブキャプション</value>
   </data>
   <data name="Function_live-captions_Description" xml:space="preserve">
-    <value>システム全体のライブキャプションを切り替えます。</value>
+    <value>システム全体のライブキャプションのオン/オフを切り替えます。</value>
   </data>
   <data name="Function_search_Name" xml:space="preserve">
     <value>検索</value>

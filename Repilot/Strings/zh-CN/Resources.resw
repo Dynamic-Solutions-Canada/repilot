@@ -43,13 +43,13 @@
     <value>工作原理</value>
   </data>
   <data name="HowItWorksDescription" xml:space="preserve">
-    <value>注册为 Microsoft 官方 Copilot 硬件键提供程序。按键会启动一个小程序，执行操作后立即退出。没有后台服务、托盘图标或常驻进程。</value>
+    <value>注册为 Microsoft 官方 Copilot 硬件键提供程序。按键会启动一个小型处理程序，执行操作后立即退出。没有后台服务、托盘图标或常驻进程。</value>
   </data>
   <data name="NoBackground.Title" xml:space="preserve">
     <value>无后台进程</value>
   </data>
   <data name="NoBackground.Message" xml:space="preserve">
-    <value>Repilot 不会在后台运行。按下 Copilot 键时，Windows 会短暂启动一个小程序，执行操作后退出。此窗口仅用于配置。</value>
+    <value>Repilot 不会在后台运行。按下 Copilot 键时，Windows 会短暂启动一个小型处理程序，执行操作后退出。此窗口仅用于配置。</value>
   </data>
   <data name="ActionShortcut.Text" xml:space="preserve">
     <value>快捷键</value>
@@ -376,10 +376,10 @@
     <value>开启或关闭屏幕键盘。</value>
   </data>
   <data name="Function_color-filters_Name" xml:space="preserve">
-    <value>颜色筛选器</value>
+    <value>颜色滤镜</value>
   </data>
   <data name="Function_color-filters_Description" xml:space="preserve">
-    <value>开启或关闭颜色筛选器。</value>
+    <value>开启或关闭颜色滤镜。</value>
   </data>
   <data name="Function_live-captions_Name" xml:space="preserve">
     <value>实时字幕</value>
