@@ -43,7 +43,7 @@
     <value>Fonctionnement</value>
   </data>
   <data name="HowItWorksDescription" xml:space="preserve">
-    <value>S’enregistre comme fournisseur officiel de la touche matérielle Copilot de Microsoft. Un appui lance un petit programme qui exécute votre action puis se ferme. Aucun service en arrière-plan, icône de notification ou processus résident.</value>
+    <value>S’enregistre comme fournisseur officiel de la touche matérielle Copilot de Microsoft. Un appui lance un petit programme qui exécute votre action puis se ferme. Aucun service en arrière-plan, aucune icône dans la zone de notification, aucun processus résident.</value>
   </data>
   <data name="NoBackground.Title" xml:space="preserve">
     <value>Aucun processus en arrière-plan</value>
@@ -76,7 +76,7 @@
     <value>par ex. ç</value>
   </data>
   <data name="ShortcutInstructions.Text" xml:space="preserve">
-    <value>Cliquez sur Enregistrer, puis appuyez sur le raccourci souhaité (par ex. Alt+Tab). Les touches sont capturées ici sans déclencher le raccourci. Appuyez sur Esc pour annuler.</value>
+    <value>Cliquez sur Enregistrer, puis appuyez sur le raccourci souhaité (par ex. Alt+Tab). Les touches sont capturées ici sans déclencher le raccourci. Appuyez sur Échap pour annuler.</value>
   </data>
   <data name="NotSet" xml:space="preserve">
     <value>(non défini)</value>
@@ -103,7 +103,7 @@
     <value>Parcourir…</value>
   </data>
   <data name="OptionalArguments.Header" xml:space="preserve">
-    <value>Arguments (facultatif)</value>
+    <value>Arguments (facultatifs)</value>
   </data>
   <data name="NothingHappens.Text" xml:space="preserve">
     <value>Aucune action pour ce geste.</value>
@@ -145,7 +145,7 @@
     <value>Appuyez sur le raccourci…</value>
   </data>
   <data name="Recording" xml:space="preserve">
-    <value>Enregistrement… (Esc)</value>
+    <value>Enregistrement… (Échap)</value>
   </data>
   <data name="SummaryNone" xml:space="preserve">
     <value>Ne rien faire</value>
