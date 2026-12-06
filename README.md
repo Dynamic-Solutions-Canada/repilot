@@ -15,6 +15,10 @@
 </p>
 
 <p align="center">
+  <img src="store-assets/microsoft/screenshots/en-US/00-hero-dark.png" alt="Repilot's name and the headline &quot;Make the Copilot key do what you want.&quot; on a purple panel, beside Repilot's Copilot key action page, enlarged, with Windows function selected and Task View chosen from the grouped list of window-management functions." width="760">
+</p>
+
+<p align="center">
   <img src="store-assets/microsoft/screenshots/en-US/01-home-dark.png" alt="Repilot's Home page: the Copilot key is assigned to Repilot and set to Task View" width="250">
   &nbsp;
   <img src="store-assets/microsoft/screenshots/en-US/02-shortcut-dark.png" alt="Map the Copilot key to a keyboard shortcut such as Alt + Tab" width="250">
