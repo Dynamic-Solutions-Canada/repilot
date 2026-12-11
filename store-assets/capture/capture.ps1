@@ -1,6 +1,7 @@
 # Repilot's Store screenshots in one listing language (store-assets/README.md, "Screenshots"). ASCII only.
 #
-# Run by capture.sh through app_test_ui, in the guest's desktop session, after screenshot-desktop.ps1
+# Run by capture-locale.sh through app_test_ui, in the guest's desktop session, once per language in
+# one throwaway session (windows-build-tools' capture-locales.sh), after screenshot-desktop.ps1
 # -Mode Prepare, with a dev package installed and Windows in this locale's display language. Reads its
 # inputs from C:\apptest\capture-input.json (locale, scale) and this locale's typed text and app names
 # from sample-data.json. For each shot it writes synthetic settings (dark theme, the app's language,
@@ -80,7 +81,7 @@ function Select-InstalledApp($Window) {
 
 # Windows itself must already be in this language; the app is set to it in each shot's settings.
 $ui = Get-DisplayLanguage   # not Get-UICulture, which reads en-US for zh-CN and ja-JP in a console (ui-lib.ps1)
-if ($ui -ne $locale) { throw "Windows is in $ui, not ${locale}; switch it first (capture.sh, CAPTURE_PREPARE_LOCALE)" }
+if ($ui -ne $locale) { throw "Windows is in $ui, not ${locale}; capture-locales.sh switches it before each language" }
 
 New-Item -ItemType Directory -Force $UiOut | Out-Null
 Get-ChildItem $UiOut -File | Where-Object Extension -in '.png', '.json' | Remove-Item
