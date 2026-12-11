@@ -22,7 +22,7 @@ Two processes ship in one MSIX (`RepilotMSIX/`). Keep the split: the keypress pa
 | Key assignment status | `Services/CopilotKeyProvider.cs` (`HandlerAppId = "App"`) |
 | Action summary, installed apps, function text | `Services/ActionSummary.cs`, `Services/InstalledAppsService.cs`, `Services/WindowsFunctionText.cs` |
 | Settings (the kit's versioned store, with Reset) | `ViewModels/UserSettings.cs`, `Classes/Settings/SettingsManager.cs`, `Classes/Settings/SettingsMigrations.cs` |
-| About content, repository, privacy URL, notices path, update check | `Classes/AboutContent.cs`; notices generated into `Repilot/THIRD-PARTY-NOTICES.txt` |
+| About content, repository, privacy URL, update check | `Classes/AboutContent.cs`; the kit's packaging writes the third-party notices into every package |
 | App icon and MSIX images | the icon masters `assets/brand/icon.svg` and `icon-mono.svg` with `icons.json`, from which `npm run icons` (devkit) writes `RepilotMSIX/Images/`, `Repilot.ico` and `Repilot.png` in `Repilot/Resources/`, and `assets/generated/` (committed output) |
 | Interface text (nine languages) | `Strings/<lang>/Resources.resw`, `Services/UiStrings.cs`, `Classes/AppLanguage.cs` |
 | "Our other apps" page | `external/promo` submodule; it follows the app's language through `PromoLocalization.LocaleProvider` (set in `App`) |
@@ -52,7 +52,7 @@ Source is authoritative in WSL, with submodules initialised (`git submodule upda
 | `npm run package:desktop` | An unsigned Store package builds, with every language resolving | Signing; that it runs |
 | `npm run check:l10n` | Every language is complete and consistent with the XAML, code and catalog | That the text is translated well |
 | `npm test` | Every harness under `tests/` passes on Linux | What needs Windows, the installed package or a key press |
-| `npm run validate` | The Linux gate: format, `.gitignore` shared block, icon, notices, screenshot, hero, listing and l10n checks, then `npm test` | A Windows compile; also run `verify:desktop` |
+| `npm run validate` | The Linux gate: format, notices, `.gitignore` shared block, kit workflow tag, icon, screenshot, hero, listing and l10n checks, then `npm test` | A Windows compile; also run `verify:desktop` |
 | `npm run icons` | Writes every app icon from `assets/brand/` (devkit; `check:icons` in `validate` fails when a committed icon differs from what the masters make) | How the icon looks; check it on a light and a dark taskbar |
 | `npm run hero` | Draws the first Store screenshot in every listing locale (devkit; `check:hero` in `validate` compares the pixels) | That the text reads well; the maintainer approves new heroes |
 | `npm run format` | Rewrites C# outside `external/` to the kit's style | Behaviour |
@@ -93,5 +93,5 @@ Use the `release` skill; a `v*` tag fails without the committed `release-notes/`
 | A feature or requirement users can see | Behaviour above, `README.md`, `store-assets/microsoft/listings.json` and the claims in `listings.md` |
 | A UI change that shows in a Store screenshot | Recapture it (`store-assets/README.md`) |
 | Release workflow or packaging | Release above, the `release` skill, `docs/development.md` |
-| A NuGet package added, removed or updated | `npm run generate:notices`, and commit the notices file |
+| A NuGet package added, removed or updated | Nothing for the notices: the packaging script writes them; `npm run notices` (in `validate`) fails if a licence can't be shipped |
 | A guide or skill moved or removed | The guidance map above and every skill that names it |
