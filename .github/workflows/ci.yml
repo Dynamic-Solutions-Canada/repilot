@@ -45,8 +45,8 @@ jobs:
         with:
           node-version: '24'
 
-      # format:check, check:gitignore, check:icons, check:notices, check:screenshots, check:listing,
-      # check:l10n, then the portable harnesses under tests/.
+      # format:check, notices, check:gitignore, check:kit-ref, check:icons, check:screenshots,
+      # check:hero, check:listing, check:l10n, then the portable harnesses under tests/.
       - name: Validate
         run: npm run validate
 

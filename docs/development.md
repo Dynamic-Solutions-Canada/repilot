@@ -42,9 +42,10 @@ The Linux checks need no Windows machine. They run through winui-app-kit's `scri
 
 | Command | What it does |
 | --- | --- |
-| `npm run validate` | The whole Linux gate: `format:check`, `check:gitignore`, `check:icons`, `check:notices`, `check:screenshots`, `check:hero`, `check:listing`, `check:l10n`, then `npm test` |
+| `npm run validate` | The whole Linux gate: `format:check`, `notices`, `check:gitignore`, `check:kit-ref`, `check:icons`, `check:screenshots`, `check:hero`, `check:listing`, `check:l10n`, then `npm test` |
 | `npm test` | Runs every harness under `tests/` (found by walking the folder) |
 | `npm run check:l10n` | The localization harness (`tests/Repilot.Localization.Tests`) |
+| `npm run notices` | The kit's notices generator (HYG-3), run on the last restore: writes a preview to `.artifacts/THIRD-PARTY-NOTICES.txt` and fails when a package's licence can't be shipped. The packaging script writes the real file into every package, so nothing is committed, and the About page's link opens that bundled copy |
 | `npm run check:gitignore` | Checks `.gitignore` ends with the kit's shared block unchanged |
 | `npm run icons` / `check:icons` | Writes every app icon from the masters in `assets/brand/`, or fails when a committed icon differs from what they make (devkit; Node 22.12 or later, below 25) |
 | `npm run hero` / `check:hero` | Draws the first Store screenshot in every listing locale from the icon, the Home page capture and each locale's `heroHeadline` and `heroSubline`, or fails when a committed one differs from what they draw (devkit; the first run downloads its pinned fonts, about 27 MB, into the user's cache) |
