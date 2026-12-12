@@ -15,7 +15,7 @@ Stop for exactly these:
 
 Steps:
 
-1. Check the tree: `git fetch origin`, then `git status` is clean and `git rev-parse HEAD` equals `git rev-parse origin/main`.
+1. Check the tree: `git fetch origin`, then `git status` is clean and `git rev-parse HEAD` equals `git rev-parse origin/main`. Then run `node /development/_standards/scripts/check-newest-kits.mjs` (KIT-6). It stops the release while a shared kit is behind its newest tag: take that tag first, as its own commit following the kit's release notes. Only when the maintainer asks to ship an urgent fix behind, add `--allow-behind "<reason>"` and repeat the reason in the report.
 2. Choose the version (semver, three parts) and read the range since the last tag: `git log --oneline $(git describe --tags --abbrev=0)..HEAD`. Draft the `en-US` notes as user-facing bullets only, with no heading and no disclosure line (CI adds both), then the six translations (`es-ES`, `fr-FR`, `de-DE`, `zh-CN`, `pt-BR`, `ja-JP`) using the terms in `Repilot/Strings/<lang>/Resources.resw`. The Canadian identities reuse `en-US` and `fr-FR`; they get no files. Each file stays under 1,500 characters (the Microsoft Store limit). STOP for approval.
 3. After approval, write `release-notes/<version>.md` and `release-notes/<version>.<identity>.md` for the six translations, and set `<Version>` in `Directory.Build.props`. Run `npm run check:listing` (the listing and these notes), `npm run validate` and `npm run package:desktop` (the unsigned Store package, which compiles both executables). If `check:listing` is not yet part of `validate` in `package.json`, add it in this commit: it waited only for the first notes files.
 4. Commit only those files, with the subject `Bump version to v<version>`.
