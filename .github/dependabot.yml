@@ -18,6 +18,12 @@ updates:
     groups:
       nuget:
         patterns: ["*"]
+      # The groups above cover only the weekly updates, so security updates need their own (HYG-8).
+      # Majors stay out of it, and get a pull request each.
+      nuget-security:
+        applies-to: security-updates
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
     ignore:
       # Owned by winui-app-kit's WinUIAppKit.Packages.props (PLAT-5); the app never moves ahead of the kit.
       - dependency-name: Microsoft.WindowsAppSDK
@@ -31,3 +37,7 @@ updates:
     groups:
       github-actions:
         patterns: ["*"]
+      github-actions-security:
+        applies-to: security-updates
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
